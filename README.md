@@ -33,14 +33,3 @@ VANN addresses these challenges by allowing passengers to check departure schedu
 4. Passengers complete payment via PromptPay QR and submit payment evidence.
 5. Administrators review and verify submitted payments.
 6. Passengers receive booking confirmation and can plan their arrival according to the scheduled departure time.
-
-## Technology Stack
-
-| Category | Technology |
-| --- | --- |
-| Frontend | React |
-| Backend | Node.js |
-| Communication | TCP Socket, JSON |
-| Database | PostgreSQL |
-| Payment | PromptPay QR |
-| Image Storage | Cloudinary |
